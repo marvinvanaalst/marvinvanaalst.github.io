@@ -1,10 +1,10 @@
 [
 	{
-		"title": "When Everyone Can Build a Model: Mechanistic Inference in the Age of AI",
-		"date": "2026-10-30",
-		"doi": "https://doi.org/10.48550/arxiv.2610.41454",
+		"title": "When everyone can build a model: mechanistic inference in the age of AI",
+		"date": "2026-11-30",
+		"doi": "https://doi.org/10.3389/fsysb.2026.2025811",
 		"authors": ["Marvin van Aalst", "Adèle H. Ribeiro", "Anna Matuszyńska"],
-		"preprint": true
+		"preprint": false
 	},
 	{
 		"title": "Hackathons as effective pedagogical tools in interdisciplinary biological training: report from two training programs for sub-Saharan African students",
