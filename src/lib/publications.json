@@ -1,45 +1,8 @@
 [
 	{
-		"title": "When everyone can build a model: mechanistic inference in the age of AI",
-		"date": "2026-11-30",
-		"doi": "https://doi.org/10.3389/fsysb.2026.2025811",
-		"authors": ["Marvin van Aalst", "Adèle H. Ribeiro", "Anna Matuszyńska"],
-		"preprint": false
-	},
-	{
-		"title": "Hackathons as effective pedagogical tools in interdisciplinary biological training: report from two training programs for sub-Saharan African students",
-		"date": "2026-08-13",
-		"doi": "https://doi.org/10.1080/00219266.2026.2710440",
-		"authors": [
-			"Marvin van Aalst",
-			"Tobias Pfennig",
-			"Faraimunashe Chirove",
-			"Marilyn Ronoh",
-			"Anna Matuszyńska"
-		],
-		"preprint": false
-	},
-	{
-		"title": "Chilling Nights Do Not Cause Starch Over-Accumulation and Trigger a Shift in Carbon Partitioning via SPS Toward Sucrose in Arabidopsis - Differing from Acclimation to Permanent Cold",
-		"date": "2026-08-03",
-		"doi": "https://doi.org/10.64898/2026.07.31.741842",
-		"authors": [
-			"Christina Bonn",
-			"Oliver Giesbrecht",
-			"Angelina Jordine",
-			"Mona Becker",
-			"Sofie Jennings",
-			"Marvin van Aalst",
-			"Joost Thomas van Dongen",
-			"Anna Matuszyńska",
-			"Lisa Fürtauer"
-		],
-		"preprint": true
-	},
-	{
 		"title": "From Field Photosynthesis to Genetic Architecture: Insights from the First Dedicated Photosynthesis Hackathon",
-		"date": "2026-07-28",
-		"doi": "https://doi.org/10.64898/2026.07.24.740625",
+		"date": "2026-12-11",
+		"doi": "https://doi.org/10.1093/jxb/erag626",
 		"authors": [
 			"Anna Matuszyńska",
 			"Olakunle Sansa",
@@ -81,6 +44,43 @@
 			"Tom P. J. M. Theeuwen",
 			"David Kramer",
 			"Johannes Kromdijk"
+		],
+		"preprint": false
+	},
+	{
+		"title": "When everyone can build a model: mechanistic inference in the age of AI",
+		"date": "2026-11-30",
+		"doi": "https://doi.org/10.3389/fsysb.2026.2025811",
+		"authors": ["Marvin van Aalst", "Adèle H. Ribeiro", "Anna Matuszyńska"],
+		"preprint": false
+	},
+	{
+		"title": "Hackathons as effective pedagogical tools in interdisciplinary biological training: report from two training programs for sub-Saharan African students",
+		"date": "2026-08-13",
+		"doi": "https://doi.org/10.1080/00219266.2026.2710440",
+		"authors": [
+			"Marvin van Aalst",
+			"Tobias Pfennig",
+			"Faraimunashe Chirove",
+			"Marilyn Ronoh",
+			"Anna Matuszyńska"
+		],
+		"preprint": false
+	},
+	{
+		"title": "Chilling Nights Do Not Cause Starch Over-Accumulation and Trigger a Shift in Carbon Partitioning via SPS Toward Sucrose in Arabidopsis - Differing from Acclimation to Permanent Cold",
+		"date": "2026-08-03",
+		"doi": "https://doi.org/10.64898/2026.07.31.741842",
+		"authors": [
+			"Christina Bonn",
+			"Oliver Giesbrecht",
+			"Angelina Jordine",
+			"Mona Becker",
+			"Sofie Jennings",
+			"Marvin van Aalst",
+			"Joost Thomas van Dongen",
+			"Anna Matuszyńska",
+			"Lisa Fürtauer"
 		],
 		"preprint": true
 	},
