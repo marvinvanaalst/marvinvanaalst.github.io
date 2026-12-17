@@ -91,6 +91,7 @@ export const talks: Talk[] = [
 ];
 
 export const teaching: Teaching[] = [
+	{ date: '2026-ws', title: 'Machine learning in natural sciences (16.02) at RWTH Aachen' },
 	{ date: '2026-03', title: 'JII Open Hackathon Nigeria' },
 	{ date: '2025-ws', title: 'Machine learning in natural sciences (16.02) at RWTH Aachen' },
 	{ date: '2025-ws', title: 'Societal challenges datathon (42.17) at RWTH Aachen' },
