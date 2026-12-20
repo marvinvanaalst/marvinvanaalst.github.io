@@ -4,7 +4,7 @@
 		"date": "2026-12-11",
 		"doi": "https://doi.org/10.1093/jxb/erag626",
 		"authors": [
-			"Anna Matuszyńska",
+			"Anna Barbara Matuszyńska",
 			"Olakunle Sansa",
 			"Femi James Adekoya",
 			"Olusegun Olaitan Akinyemi",
@@ -51,7 +51,7 @@
 		"title": "When everyone can build a model: mechanistic inference in the age of AI",
 		"date": "2026-11-30",
 		"doi": "https://doi.org/10.3389/fsysb.2026.2025811",
-		"authors": ["Marvin van Aalst", "Adèle H. Ribeiro", "Anna Matuszyńska"],
+		"authors": ["Marvin van Aalst", "Adèle H. Ribeiro", "Anna Barbara Matuszyńska"],
 		"preprint": false
 	},
 	{
@@ -63,7 +63,7 @@
 			"Tobias Pfennig",
 			"Faraimunashe Chirove",
 			"Marilyn Ronoh",
-			"Anna Matuszyńska"
+			"Anna Barbara Matuszyńska"
 		],
 		"preprint": false
 	},
@@ -79,7 +79,7 @@
 			"Sofie Jennings",
 			"Marvin van Aalst",
 			"Joost Thomas van Dongen",
-			"Anna Matuszyńska",
+			"Anna Barbara Matuszyńska",
 			"Lisa Fürtauer"
 		],
 		"preprint": true
@@ -97,7 +97,7 @@
 			"Maja Strauch",
 			"El-Hadji Malick Cisse",
 			"Tanvir Hassan",
-			"Anna Matuszyńska"
+			"Anna Barbara Matuszyńska"
 		],
 		"preprint": true
 	},
@@ -111,7 +111,7 @@
 			"Tanvir Hassan",
 			"William Gaultier",
 			"David Colliaux",
-			"Anna Matuszyńska"
+			"Anna Barbara Matuszyńska"
 		],
 		"preprint": false
 	},
@@ -125,7 +125,7 @@
 			"Tanvir Hassan",
 			"William Gaultier",
 			"David Colliaux",
-			"Anna Matuszyńska"
+			"Anna Barbara Matuszyńska"
 		],
 		"preprint": false
 	},
@@ -173,7 +173,7 @@
 		"title": "MxlPy—Python package for mechanistic learning and hybrid modelling in life science",
 		"date": "2024-12-26",
 		"doi": "https://doi.org/10.1093/bioadv/vbaf294",
-		"authors": ["Marvin van Aalst", "Tim Nies", "Tobias Pfennig", "Anna Matuszyńska"],
+		"authors": ["Marvin van Aalst", "Tim Nies", "Tobias Pfennig", "Anna Barbara Matuszyńska"],
 		"preprint": false
 	},
 	{
@@ -202,7 +202,7 @@
 			"Elouën Corvest",
 			"Marvin van Aalst",
 			"Lisa Fürtauer",
-			"Anna Matuszyńska"
+			"Anna Barbara Matuszyńska"
 		],
 		"preprint": false
 	},
@@ -269,7 +269,7 @@
 			"Alejandro Brand",
 			"Oliver Ebenhöh",
 			"Alain F. Tissier",
-			"Anna Matuszyńska"
+			"Anna Barbara Matuszyńska"
 		],
 		"preprint": false
 	},
@@ -318,7 +318,7 @@
 			"Brandon Hank",
 			"Büsra Demirtas",
 			"Oliver Ebenhöh",
-			"Anna Matuszyńska"
+			"Anna Barbara Matuszyńska"
 		],
 		"preprint": false
 	},
@@ -326,7 +326,7 @@
 		"title": "Constructing and analysing dynamic models with modelbase v1.2.3: a software update",
 		"date": "2021-04-20",
 		"doi": "https://doi.org/10.1186/s12859-021-04122-7",
-		"authors": ["Marvin van Aalst", "Oliver Ebenhöh", "Anna Matuszyńska"],
+		"authors": ["Marvin van Aalst", "Oliver Ebenhöh", "Anna Barbara Matuszyńska"],
 		"preprint": false
 	},
 	{
@@ -345,7 +345,7 @@
 			"Marvin van Aalst",
 			"Nima P. Saadat",
 			"Tim Nies",
-			"Anna Matuszyńska"
+			"Anna Barbara Matuszyńska"
 		],
 		"preprint": false
 	},
